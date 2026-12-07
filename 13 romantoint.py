@@ -11,7 +11,7 @@ class Solution:
         }
 
         total = 0
-        i = 0
+        i = 0 
 
         while i < len(s):
             # If next value is larger, subtract current
